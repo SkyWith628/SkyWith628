@@ -14,7 +14,6 @@
 <br><br>
 
 <a href="https://hskywith.tistory.com"><img src="https://img.shields.io/badge/Blog-tistory-555555?style=flat-square" alt="Blog" /></a>
-<a href="https://www.notion.so/f089caa5141d414196d7170b2d8c1ed6?pvs=12"><img src="https://img.shields.io/badge/Portfolio-Notion-555555?style=flat-square&logo=notion&logoColor=white" alt="Portfolio" /></a>
 
 </div>
 
@@ -131,12 +130,9 @@ GitHub Webhook은 응답이 늦으면 실패로 처리하는데, PR이 조금만
 | toss-llm-trader | 2026.08 | LLM 매매가 단순 보유보다 나은지 모의투자로 재 본 실험. 백테스트가 미래 가격을 미리 보지 못하게 막았습니다. | [코드](https://github.com/SkyWith628/toss-llm-trader) |
 | 케어노트AI | 2026.10 | 요양보호사의 음성 기록을 방문요양 기록지 초안으로 바꾸는 서비스 기획 (2026 지능정보 SW 아이디어 경진대회) | [코드](https://github.com/SkyWith628/carenote-ai) |
 | OBLIGE | 2026.05 ~ 06 | 공병 사진을 YOLOv8로 인식해 포인트로 돌려주는 ESG 화장품 쇼핑몰. 반납 안내는 tool-use LLM 어시스턴트가 맡습니다. | [코드](https://github.com/SkyWith628/oblige) · [사이트](https://skywith628.github.io/oblige/) |
-| JABIS | 2026.03 | 음성으로 대화하는 학습 도우미 데스크톱 앱 (Electron) | [코드](https://github.com/SkyWith628/jabis) |
-| Todo List | 2026.01 | React·TypeScript 할 일 관리 앱 | [코드](https://github.com/SkyWith628/todo-list) · [사이트](https://skywith628.github.io/todo-list/) |
 | 환율과 코스피 | 2025.09 ~ 12 | 환율이 코스피에 주는 영향을 회귀·PCA·ARIMA로 분석, KIPS 학술대회 발표 | [코드](https://github.com/SkyWith628/kospi-exchange-analysis) |
-| shop69 | 학부 수업 | 프레임워크 없이 PHP·MySQL로 만든 첫 쇼핑몰. 같은 주제를 CHECKMATE로 다시 만들었습니다. | [코드](https://github.com/SkyWith628/php_shop_project) |
 
-<sub>수업 실습: [iOS Practice](https://github.com/SkyWith628/ios-practice) (Swift·UIKit) · [Data Analysis](https://github.com/SkyWith628/Data_Analysis_Python) (pandas·numpy) · [Unity Game Basics](https://github.com/SkyWith628/unity-game-basics) (Unity·C#)</sub>
+<sub>수업 실습으로 Swift·UIKit, pandas·numpy, Unity·C#도 다뤄 봤습니다.</sub>
 
 ---
 
