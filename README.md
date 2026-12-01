@@ -12,7 +12,7 @@
 
 **에이전트의 하네스를 만드는 백엔드 개발자입니다.** 모델이 틀려도 결과는 틀리지 않게, 검증·재시도·사람 승인·대체 결과를 코드로 설계합니다.
 
-에이전트는 모델과 하네스로 이루어진다고 봅니다. 모델이 틀리는 건 막을 수 없어도, 틀린 결과가 사용자에게 나가는 건 하네스로 막을 수 있습니다. 그래서 기능보다 먼저 출력 검사, 실패했을 때 내보낼 대체 결과, 되돌릴 수 없는 행동 앞의 사람 승인을 정하고(하네스 엔지니어링), 모델에 무엇을 얼마나 보여 줄지는 조건을 바꿔 돌린 숫자로 정합니다(컨텍스트 엔지니어링).
+에이전트는 모델과 하네스로 이루어진다고 봅니다. 모델이 틀리는 건 막을 수 없어도, 틀린 결과가 사용자에게 나가는 건 하네스로 막을 수 있습니다. 그래서 기능보다 먼저 출력 검사, 실패했을 때 내보낼 대체 결과, 되돌릴 수 없는 행동 앞의 사람 승인을 정하고, 모델에 무엇을 얼마나 보여 줄지는 조건을 바꿔 돌린 숫자로 정합니다.
 
 인덕대학교 컴퓨터소프트웨어학과 2027년 졸업 예정이고, 신입 AI Agent Engineer, 에이전틱·하네스 엔지니어링, 백엔드 자리를 찾고 있습니다.
 
@@ -22,7 +22,7 @@
 
 | 프로젝트 | 무엇을 | 역할 | 결과 |
 | --- | --- | --- | --- |
-| [agent-harness](https://github.com/SkyWith628/agent-harness) | 검증·재시도·사람 승인·대체 결과를 묶은 LangGraph 하네스 템플릿 | 개인 | 재생성 1회로 쓸 수 있는 결과 51% → 77%(합성 데이터), pytest 185개 |
+| [agent-harness](https://github.com/SkyWith628/agent-harness) | 검증·재시도·사람 승인·대체 결과를 묶은 LangGraph 하네스 템플릿 | 개인 | 재생성 1회로 쓸 수 있는 결과 51% → 77%, pytest 185개 |
 | [Persona_ize](https://github.com/SkyWith628/persona-ize) | 받는 사람에 맞게 말투를 바꾸되 날짜·약속은 지키는 AI 첨삭 | 4인 팀장, 개발 전담 | 컨텍스트 4조건 192회 비교, pytest 1,650개 |
 | [skywith-marketplace](https://github.com/SkyWith628/skywith-marketplace) | Claude Code용 하네스: 위험 명령은 실행 전에 묻고, 검사가 실패하면 종료를 보류 | 개인 | 가드 2개, 종료 전 검증, 테스트 26개 |
 | [직구곰](https://github.com/SkyWith628/jikgugom) | 마진·발주는 코드로, 상품 평가·CS만 LLM으로 한 구매대행 자동화 | 개인 | 적자 주문 자동 차단, pytest 311개 |
@@ -33,7 +33,7 @@
 
 - **agent-harness**: 다음 단계를 모델이 아니라 상태만 보는 함수가 정하게 했습니다. 같은 입력이 같은 경로를 타야 테스트할 수 있어서, 모델이 스스로 경로를 고르는 유연성은 포기했습니다.
 - **직구곰**: 주문이 들어오면 현재 원가로 이익을 다시 계산하고, 적자거나 품절이면 발주하지 않고 승인 큐로 보냅니다. Amazon 결제는 되돌릴 수 없어서 자동화하지 않았습니다.
-- **Persona_ize**: 대화 그래프(Neo4j)가 가장 좋을 거라 예상했지만, 측정해 보니 토큰은 1.62배 쓰는데 나아진 사례가 적어서 기본값에서 뺐습니다.
+- **Persona_ize**: Neo4j 대화 그래프가 가장 좋을 거라 예상했지만, 측정해 보니 토큰은 1.62배 쓰는데 나아진 사례가 적어서 기본값에서 뺐습니다.
 
 ## Other Projects
 
@@ -54,7 +54,7 @@
 | --- | --- |
 | Backend | Python, FastAPI, SQLAlchemy, Redis |
 | LLM | LangGraph, Claude API, Gemini API |
-| Database | PostgreSQL (pgvector, RLS), SQLite, Neo4j |
+| Database | PostgreSQL, pgvector, SQLite, Neo4j |
 | Infra | Docker Compose, GitHub Actions, AWS ECS Fargate |
 
 ## Awards
@@ -63,7 +63,7 @@
 - 2026 지능정보 SW 아이디어 경진대회 우수상, 고려대 지능정보 아카데미 (케어노트AI)
 - 2025 Laravel 웹 솔루션 경진대회 은상
 - 2025 온라인쇼핑몰 개발 경진대회 은상 (shop69)
-- 2025 대학생 핵심역량진단(K-CESA) 최우수상
+- 2025 K-CESA 핵심역량진단 최우수상
 - 2024 Smart DBMS 경진대회 동상
 
 ## Activities
