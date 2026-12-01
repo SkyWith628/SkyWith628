@@ -131,6 +131,7 @@ GitHub Webhook은 응답이 늦으면 실패로 처리하는데, PR이 조금만
 | 케어노트AI | 2026.10 | 요양보호사의 음성 기록을 방문요양 기록지 초안으로 바꾸는 서비스 기획 (2026 지능정보 SW 아이디어 경진대회) | [코드](https://github.com/SkyWith628/carenote-ai) |
 | OBLIGE | 2026.05 ~ 06 | 공병 사진을 YOLOv8로 인식해 포인트로 돌려주는 ESG 화장품 쇼핑몰. 반납 안내는 tool-use LLM 어시스턴트가 맡습니다. | [코드](https://github.com/SkyWith628/oblige) · [사이트](https://skywith628.github.io/oblige/) |
 | 환율과 코스피 | 2025.09 ~ 12 | 환율이 코스피에 주는 영향을 회귀·PCA·ARIMA로 분석, KIPS 학술대회 발표 | [코드](https://github.com/SkyWith628/kospi-exchange-analysis) |
+| shop69 | 2025 1학기 | 학과 쇼핑몰 경진대회 은상. 프레임워크 없이 PHP·MySQL로 만든 첫 쇼핑몰. 같은 주제를 CHECKMATE로 다시 만들었습니다. | [코드](https://github.com/SkyWith628/php_shop_project) |
 
 <sub>수업 실습으로 Swift·UIKit, pandas·numpy, Unity·C#도 다뤄 봤습니다.</sub>
 
