@@ -121,13 +121,13 @@ Webhook·Redis 큐·Worker 분리, pytest 55개
 
 | 프로젝트 | 기간 | 내용 |
 | :-- | :-: | :-- |
-| [CHECKMATE](https://github.com/SkyWith628/checkmate) | 2026.03 ~ 05 | 주얼리 쇼핑몰을 Next.js·Supabase로 다시 만들고 주문 금액·재고 판단을 DB 함수와 RLS 정책 53개로 옮김 · 2인 팀, 우수상 |
+| [CHECKMATE](https://github.com/SkyWith628/checkmate) | 2026.03~05 | 주얼리 쇼핑몰을 Next.js·Supabase로 다시 만들고 주문 금액·재고 판단을 DB 함수와 RLS 정책 53개로 옮김 · 2인 팀, 우수상 |
 | [경쟁사 모니터링 Agent](https://github.com/SkyWith628/competitor-monitoring-agent) | 2026.11 | 4인 팀 PM·플랫폼 담당. 단계별 데이터 형식, 폴더 소유권, 브랜치 보호 규칙을 정함 |
 | [Snip](https://github.com/SkyWith628/url-shortener) | 2026.11 | URL 단축 서비스를 컨테이너 3개로 나눠 AWS ECS Fargate에 배포 |
-| [toss-llm-trader](https://github.com/SkyWith628/toss-llm-trader) | 2026.08 ~ 11 | LLM 매매가 Buy&Hold보다 나은지 미래 데이터를 엿보지 않는 조건에서 재는 실험 |
-| [OBLIGE](https://github.com/SkyWith628/oblige) | 2026.05 ~ 06 | 공병 사진을 YOLOv8로 인식해 포인트로 돌려주는 ESG 쇼핑몰 · 팀 프로젝트 개발 단독 담당 |
-| [케어노트AI](https://github.com/SkyWith628/carenote-ai) | 2026.09 ~ 10 | 요양보호사 음성 기록을 방문요양 기록지 초안으로 바꾸는 서비스 기획 · 우수상 |
-| [환율과 코스피](https://github.com/SkyWith628/kospi-exchange-analysis) | 2025.09 ~ 12 | 환율이 코스피 수익률에 주는 영향을 회귀·PCA·ARIMA로 분석 · 학과 세미나 발표 |
+| [toss-llm-trader](https://github.com/SkyWith628/toss-llm-trader) | 2026.08~11 | LLM 매매가 Buy&Hold보다 나은지 미래 데이터를 엿보지 않는 조건에서 재는 실험 |
+| [OBLIGE](https://github.com/SkyWith628/oblige) | 2026.05~06 | 공병 사진을 YOLOv8로 인식해 포인트로 돌려주는 ESG 쇼핑몰 · 팀 프로젝트 개발 단독 담당 |
+| [케어노트AI](https://github.com/SkyWith628/carenote-ai) | 2026.09~10 | 요양보호사 음성 기록을 방문요양 기록지 초안으로 바꾸는 서비스 기획 · 우수상 |
+| [환율과 코스피](https://github.com/SkyWith628/kospi-exchange-analysis) | 2025.09~12 | 환율이 코스피 수익률에 주는 영향을 회귀·PCA·ARIMA로 분석 · 학과 세미나 발표 |
 | [shop69](https://github.com/SkyWith628/php_shop_project) | 2025 | 프레임워크 없이 PHP·MySQL로 만든 첫 쇼핑몰 · 은상 |
 
 ## Awards
