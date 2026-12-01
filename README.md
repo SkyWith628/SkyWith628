@@ -10,11 +10,11 @@
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 [![Blog](https://img.shields.io/badge/Blog-tistory-555555?style=flat-square)](https://hskywith.tistory.com)
 
-**LLM 기능을 서비스에 안전하게 붙이는 백엔드 개발자입니다.**
+**LLM이 틀려도 서비스는 틀리지 않게 만드는 백엔드 개발자입니다.**
 
-지금은 4인 팀을 맡아 메시지 첨삭 서비스 [Persona_ize](https://github.com/SkyWith628/persona-ize)를 개발하고 있습니다. 받는 사람에 맞게 말투를 바꾸되, 다시 쓴 문장에 원문의 날짜와 약속이 그대로 남아 있는지 코드로 검사하고, 통과하지 못하면 원문을 돌려주도록 만들고 있습니다. 12월 21일 고려대 지능정보 아카데미 최종 경진대회에 출품할 예정입니다.
+지금은 4인 팀장으로 메시지 첨삭 서비스 [Persona_ize](https://github.com/SkyWith628/persona-ize)를 만들고 있습니다. AI가 문장을 다듬다 보면 "내일 오전까지"가 "최대한 빨리"로 바뀌기도 해서, 다시 쓴 문장에 원문의 날짜와 약속이 남아 있는지 코드로 검사하고 통과하지 못하면 원문을 돌려주게 했습니다. 어떤 맥락을 넣어야 첨삭이 나아지는지도 4가지 조건을 192번 돌려 보고 정했습니다.
 
-이 과정에서 반복해서 짜던 검증, 재시도, 사람 승인 흐름은 [agent-harness](https://github.com/SkyWith628/agent-harness)로 떼어 내 템플릿으로 정리했고, 구매대행 자동화 프로젝트 직구곰의 고객 문의 응대에도 같은 구조를 붙여 보고 있습니다.
+이렇게 프로젝트마다 다시 짜던 검증, 재시도, 사람 승인 흐름은 [agent-harness](https://github.com/SkyWith628/agent-harness)로 떼어 냈습니다. 같은 코드로 직구곰의 고객 응대를 돌려 보니, 검증을 껐을 때 24% 나가던 잘못된 답이 켰을 때는 한 건도 나가지 않았습니다.
 
 인덕대학교 컴퓨터소프트웨어학과 2027년 졸업 예정이고, 신입 AI Agent Engineer, 에이전틱·하네스 엔지니어링, 백엔드 자리를 찾고 있습니다.
 
