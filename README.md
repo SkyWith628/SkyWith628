@@ -1,10 +1,20 @@
-# SkyWith
+![SkyWith](https://capsule-render.vercel.app/api?type=rect&color=0:1F2937,100:374151&height=120&section=header&text=SkyWith&fontSize=44&fontColor=F9FAFB&desc=Agentic%20Engineering%20%C2%B7%20Harness%20Engineering%20%C2%B7%20Backend&descSize=16&descAlignY=75&fontAlignY=40)
 
-Python 백엔드 개발자. LLM 에이전트의 검증·재시도·사람 승인 흐름을 만듭니다.
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+[![Blog](https://img.shields.io/badge/Blog-tistory-555555?style=flat-square)](https://hskywith.tistory.com)
 
-LLM을 붙인 서비스를 여러 번 만들면서, 모델이 틀리는 건 막을 수 없어도 틀린 결과가 사용자에게 나가는 건 막을 수 있다는 걸 알게 됐습니다. 그래서 기능보다 먼저 출력 검사, 실패했을 때 내보낼 대체 결과, 되돌릴 수 없는 행동 앞의 사람 승인을 설계하고, 효과는 조건을 바꿔 돌린 숫자로 확인합니다.
+**에이전트의 하네스를 만드는 백엔드 개발자입니다.** 모델이 틀려도 결과는 틀리지 않게, 검증·재시도·사람 승인·대체 결과를 코드로 설계합니다.
 
-인덕대학교 컴퓨터소프트웨어학과 2027년 졸업 예정이고, 신입 백엔드, AI 에이전트 개발, 하네스 엔지니어링 자리를 찾고 있습니다.
+에이전트는 모델과 하네스로 이루어진다고 봅니다. 모델이 틀리는 건 막을 수 없어도, 틀린 결과가 사용자에게 나가는 건 하네스로 막을 수 있습니다. 그래서 기능보다 먼저 출력 검사, 실패했을 때 내보낼 대체 결과, 되돌릴 수 없는 행동 앞의 사람 승인을 정하고(하네스 엔지니어링), 모델에 무엇을 얼마나 보여 줄지는 조건을 바꿔 돌린 숫자로 정합니다(컨텍스트 엔지니어링).
+
+인덕대학교 컴퓨터소프트웨어학과 2027년 졸업 예정이고, 신입 AI Agent Engineer, 에이전틱·하네스 엔지니어링, 백엔드 자리를 찾고 있습니다.
 
 지금은 [Persona_ize](https://github.com/SkyWith628/persona-ize)를 12월 21일 고려대 지능정보 아카데미 최종 경진대회에 맞춰 다듬고 있습니다.
 
@@ -12,9 +22,9 @@ LLM을 붙인 서비스를 여러 번 만들면서, 모델이 틀리는 건 막�
 
 | 프로젝트 | 무엇을 | 역할 | 결과 |
 | --- | --- | --- | --- |
-| [agent-harness](https://github.com/SkyWith628/agent-harness) | LLM 기능의 검증·재시도·사람 승인·대체 결과를 묶은 LangGraph 템플릿 | 개인 | 재생성 1회로 쓸 수 있는 결과 51% → 77%(합성 데이터), pytest 185개 |
-| [Persona_ize](https://github.com/SkyWith628/persona-ize) | 받는 사람에 맞게 말투를 바꾸되 날짜·약속은 지키는 AI 첨삭 | 4인 팀장, 개발 전담 | 맥락 4조건 192회 비교, pytest 1,650개 |
-| [skywith-marketplace](https://github.com/SkyWith628/skywith-marketplace) | Claude Code의 위험 명령을 실행 전에 막는 훅 플러그인 | 개인 | 가드 2개, 종료 전 검증, 테스트 26개 |
+| [agent-harness](https://github.com/SkyWith628/agent-harness) | 검증·재시도·사람 승인·대체 결과를 묶은 LangGraph 하네스 템플릿 | 개인 | 재생성 1회로 쓸 수 있는 결과 51% → 77%(합성 데이터), pytest 185개 |
+| [Persona_ize](https://github.com/SkyWith628/persona-ize) | 받는 사람에 맞게 말투를 바꾸되 날짜·약속은 지키는 AI 첨삭 | 4인 팀장, 개발 전담 | 컨텍스트 4조건 192회 비교, pytest 1,650개 |
+| [skywith-marketplace](https://github.com/SkyWith628/skywith-marketplace) | Claude Code용 하네스: 위험 명령은 실행 전에 묻고, 검사가 실패하면 종료를 보류 | 개인 | 가드 2개, 종료 전 검증, 테스트 26개 |
 | [직구곰](https://github.com/SkyWith628/jikgugom) | 마진·발주는 코드로, 상품 평가·CS만 LLM으로 한 구매대행 자동화 | 개인 | 적자 주문 자동 차단, pytest 311개 |
 | [CodeSage](https://github.com/SkyWith628/codesage) | PR diff만 골라 리뷰하는 GitHub App 봇 | 개인 | Webhook·Redis 큐·Worker 분리, pytest 55개 |
 | [AI Radar](https://github.com/SkyWith628/ai-radar) | 새 AI 소식을 모아 한국어로 요약하는 개인 대시보드 | 개인 | 수집기 8개, 프롬프트 인젝션·SSRF 방어, pytest 169개 |
