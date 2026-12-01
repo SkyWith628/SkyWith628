@@ -1,14 +1,20 @@
-![SkyWith](https://capsule-render.vercel.app/api?type=rect&color=0:1F2937,100:374151&height=120&section=header&text=SkyWith&fontSize=44&fontColor=F9FAFB&desc=Agentic%20Engineering%20%C2%B7%20Harness%20Engineering%20%C2%B7%20Backend&descSize=16&descAlignY=75&fontAlignY=40)
+<div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-[![Blog](https://img.shields.io/badge/Blog-tistory-555555?style=flat-square)](https://hskywith.tistory.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=SkyWith&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=Agentic%20Engineering%20%C2%B7%20Harness%20Engineering%20%C2%B7%20Backend&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="SkyWith" />
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white" alt="Claude API" />
+<br />
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+
+<a href="https://hskywith.tistory.com"><img src="https://img.shields.io/badge/Blog-Tistory-000000?style=for-the-badge&logo=tistory&logoColor=white" alt="Blog" /></a>
+
+</div>
 
 **LLM이 틀려도 서비스는 틀리지 않게 만드는 백엔드 개발자입니다.**
 
