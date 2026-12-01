@@ -2,6 +2,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,100:06B6D4&height=200&section=header&text=SkyWith&fontSize=60&fontColor=FFFFFF&fontAlignY=36&desc=Agentic%20Engineering%20%C2%B7%20Harness%20Engineering%20%C2%B7%20Backend&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="SkyWith" />
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=6366F1&center=true&vCenter=true&width=600&lines=Agentic+Engineering;Harness+Engineering;Backend+with+Python+%26+FastAPI" alt="Typing SVG" />
+
 <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
 <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" alt="LangGraph" />
@@ -28,81 +30,33 @@
 
 <table>
 <tr>
-<td width="50%" valign="top">
-
-### [agent-harness](https://github.com/SkyWith628/agent-harness)
-<sub>2026.11 · 개인</sub>
-
-검증·재시도·사람 승인·대체 결과를 묶은 LangGraph 하네스 템플릿
-
-재생성 1회로 쓸 수 있는 결과 51% → 77%, pytest 185개
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" />
-
+<td width="50%" align="center">
+<a href="https://github.com/SkyWith628/agent-harness"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyWith628&repo=agent-harness&theme=tokyonight&hide_border=true&description_lines_count=2" alt="agent-harness" /></a>
+<br /><sub>2026.11 · 개인 · 재생성 1회로 쓸 수 있는 결과 51% → 77%</sub>
 </td>
-<td width="50%" valign="top">
-
-### [Persona_ize](https://github.com/SkyWith628/persona-ize)
-<sub>2026.11 ~ 개발 중 · 4인 팀장, 개발 전담</sub>
-
-받는 사람에 맞게 말투를 바꾸되 날짜·약속은 지키는 AI 첨삭 서비스
-
-컨텍스트 4조건 192회 비교, pytest 1,650개
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white" alt="Neo4j" />
-
+<td width="50%" align="center">
+<a href="https://github.com/SkyWith628/persona-ize"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyWith628&repo=persona-ize&theme=tokyonight&hide_border=true&description_lines_count=2" alt="persona-ize" /></a>
+<br /><sub>2026.11 ~ 개발 중 · 4인 팀장 · 컨텍스트 4조건 192회 비교</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [skywith-marketplace](https://github.com/SkyWith628/skywith-marketplace)
-<sub>2026.11 · 개인</sub>
-
-Claude Code용 하네스. 위험 명령은 실행 전에 묻고, 검사가 실패하면 종료를 보류
-
-가드 2개, 종료 전 검증 훅, 테스트 26개
-
-<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude Code" />
-
+<td width="50%" align="center">
+<a href="https://github.com/SkyWith628/skywith-marketplace"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyWith628&repo=skywith-marketplace&theme=tokyonight&hide_border=true&description_lines_count=2" alt="skywith-marketplace" /></a>
+<br /><sub>2026.11 · 개인 · 위험 명령 가드, 종료 전 검증 훅</sub>
 </td>
-<td width="50%" valign="top">
-
-### [직구곰](https://github.com/SkyWith628/jikgugom)
-<sub>2026.04 ~ 06 · 개인</sub>
-
-마진·발주는 코드로, 상품 평가와 CS만 LLM에 맡긴 구매대행 자동화
-
-적자 주문 자동 발주 차단, pytest 311개
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" /> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-
+<td width="50%" align="center">
+<a href="https://github.com/SkyWith628/jikgugom"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyWith628&repo=jikgugom&theme=tokyonight&hide_border=true&description_lines_count=2" alt="jikgugom" /></a>
+<br /><sub>2026.04 ~ 06 · 개인 · 적자 주문 자동 발주 차단, pytest 311개</sub>
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">
-
-### [CodeSage](https://github.com/SkyWith628/codesage)
-<sub>2026.02 ~ 04 · 개인</sub>
-
-PR diff만 골라 리뷰 코멘트를 다는 GitHub App 봇
-
-Webhook·Redis 큐·Worker 분리, pytest 55개
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-
+<td width="50%" align="center">
+<a href="https://github.com/SkyWith628/codesage"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyWith628&repo=codesage&theme=tokyonight&hide_border=true&description_lines_count=2" alt="codesage" /></a>
+<br /><sub>2026.02 ~ 04 · 개인 · Webhook·Redis 큐·Worker 분리</sub>
 </td>
-<td width="50%" valign="top">
-
-### [AI Radar](https://github.com/SkyWith628/ai-radar)
-<sub>2026.11 ~ 개발 중 · 개인</sub>
-
-새로 뜬 AI 레포·논문·소식을 모아 한국어로 요약하는 개인 대시보드
-
-수집기 8개, 프롬프트 인젝션·SSRF 방어, pytest 169개
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-
+<td width="50%" align="center">
+<a href="https://github.com/SkyWith628/ai-radar"><img src="https://github-readme-stats.vercel.app/api/pin/?username=SkyWith628&repo=ai-radar&theme=tokyonight&hide_border=true&description_lines_count=2" alt="ai-radar" /></a>
+<br /><sub>2026.11 ~ 개발 중 · 개인 · 프롬프트 인젝션·SSRF 방어</sub>
 </td>
 </tr>
 </table>
@@ -146,7 +100,14 @@ Webhook·Redis 큐·Worker 분리, pytest 55개
 - 컴퓨터소프트웨어학과 학생회장, 총학생회 기획부장
 - 전공 멘토: iOS 프로그래밍 기초 2025, 데이터베이스·Java·PHP 쇼핑몰 실무 2026
 
-<br />
+## GitHub Stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=SkyWith628&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SkyWith628&layout=compact&theme=tokyonight&hide_border=true&langs_count=6&hide=html,css,jupyter%20notebook" alt="Top languages" />
+
+</div>
 
 <div align="center">
 
