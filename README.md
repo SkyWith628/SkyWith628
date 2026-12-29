@@ -92,18 +92,6 @@ Webhook·Redis 큐·Worker 분리, pytest 55개
 <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 
 </td>
-<td width="50%" valign="top">
-
-### [AI Radar](https://github.com/SkyWith628/ai-radar)
-<sub>2026.11 ~ 개발 중 · 개인</sub>
-
-새로 뜬 AI 레포·논문·소식을 모아 한국어로 요약하는 개인 대시보드
-
-수집기 8개, 프롬프트 인젝션·SSRF 방어, pytest 169개
-
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-
-</td>
 </tr>
 </table>
 
